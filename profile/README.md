@@ -31,7 +31,9 @@ Well-considered tools are designed to be:
 
 ## Repositories
 
-- **cqrs-lite** — Guardrails for command/query separation on top of Symfony Messenger
+- **cqrs** — Guardrails for command/query
+- **cqrs-messenger** Symfony messenger adapter
+- **cqrs-inmemory** InMemory messenger adapter
 - **domain-kit** — Lightweight primitives for modeling rich domains (planned)
 - **inmemory** — In-memory infrastructure adapters for fast prototyping (planned)
 - **domain-testing** — Test helpers for domain-first development (planned)
@@ -45,3 +47,5 @@ Well-considered tools are designed to be:
 - No dogmatic DDD
 
 If a tool grows too large, it has failed its purpose.
+
+
